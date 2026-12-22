@@ -11,7 +11,8 @@ redirect_from:
 
 Preprints
 ------
-* (With [C. Puntini](https://ucrisportal.univie.ac.at/de/persons/christian-puntini/){:target="_blank",rel="noopener"}) A note on the lower boundary condition for Ekman flows. [arXiv:2607.29261](https://arxiv.org/abs/2607.29261){:target="_blank",rel="noopener"}, 11 pp.
+* (With [J. Chu](https://www.researchgate.net/profile/Jifeng-Chu){:target="_blank",rel="noopener"} and [Q. Ding](https://www.researchgate.net/profile/Qixing-Ding){:target="_blank",rel="noopener"}) Linear and nonlinear stability of stratified laminar flows with a free surface. [arXiv:2612.35414](https://arxiv.org/abs/2612.35414){:target="_blank",rel="noopener"}, 12 pp.
+* (With [C. Puntini](https://ucrisportal.univie.ac.at/de/persons/christian-puntini/){:target="_blank",rel="noopener"}) A note on the lower boundary condition for Ekman flows. [arXiv:2607.29261](https://arxiv.org/abs/2607.29261){:target="_blank",rel="noopener"}, 12 pp.
 
 
 Published articles
